@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 REVIEW = (
-    "★★★★☆ Great couch, terrible management: dinner is 40 minutes "
-    "late, walks get cancelled for 'rain,' yet he cries into my fur "
-    "and shares his fries, so I renew the lease."
+    "★★★★☆ Cozy couch, unreliable management — dinner 40 minutes "
+    "late, walks cancelled for drizzle, but he shares his fries and "
+    "cries into my fur, so I'm renewing the lease."
 )
 LIMIT = 199
 
